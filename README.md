@@ -14,7 +14,4 @@ The repository will be progressively updated.
 
 Structure
 
-  - Class - slides presented in class
-  - Lab - notebooks and data used for the lab activities
-  	- The solutions of the lab assignments will be discussed during the lab and released the day before the following lab
-
+One folder per session, the folder labs are included in the session immediately preceding the lab
